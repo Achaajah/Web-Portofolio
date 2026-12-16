@@ -1,0 +1,5 @@
+Taruh screenshot projek di folder ini dengan nama persis:
+  himtika.png  -> tampil di projek Website Informasi Himtika
+  kairos.png   -> tampil di projek Kairos
+Rekomendasi: rasio 16:9 (contoh 1600x900), format PNG atau JPG (ganti nama di projek.html jika memakai .jpg).
+Kalau file belum ada, halaman otomatis menampilkan kotak placeholder.
